@@ -4,7 +4,7 @@
 
 ## Overview
 
-Send traces to Pydantic Logfire from Open WebUI events. Changes to OWUI are then tracked and can be queried using the Pydantic Logfire web portal. All [OWUI events from the catalog](https://docs.openwebui.com/features/extensibility/plugin/functions/event/#the-event-catalog) are added as traces.
+A function to create traces to [Pydantic Logfire](https://github.com/pydantic/logfire) from [Open WebUI](https://github.com/open-webui/open-webui) events. Changes to OWUI are tracked and can be queried using the Pydantic Logfire web portal. All [OWUI events from the catalog](https://docs.openwebui.com/features/extensibility/plugin/functions/event/#the-event-catalog) are added as traces.
 
 ![image](https://community.s3.openwebui.com/uploads/users/6aee75c4-ff7b-4563-8eaf-9807e3e919a7/2026/07/82d6c63a-2dde-44a9-9897-20587a679076.png)
 
