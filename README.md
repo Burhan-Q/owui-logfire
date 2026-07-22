@@ -1,4 +1,4 @@
-# ![image](https://avatars.githubusercontent.com/u/110818415?s=80&v=4) Pydantic Logfire Tracing
+# ![image](https://avatars.githubusercontent.com/u/110818415?s=40&v=4) Pydantic Logfire Tracing
 
 **IMPORTANT**: Open WebUI v0.10.0 or newer is required to use Event Functions
 
